@@ -1,5 +1,5 @@
 const SYSTEMS_CONFIG = [
-  { id: 1, title: 'منظومة مدرسة الساحل المالية', url: 'https://script.google.com/macros/s/AKfycbyruOsFJq8BepAmP9cADWS99hYBBwhJ60VSEg-UrjSC2GMr8f7TUk6QTWxT9f8hZLkZSA/exec', description: 'إدارة الرسوم الدراسية والحسابات والتقارير المالية.' },
+  { id: 1, title: 'منظومة مدرسة الساحل المالية', url: 'https://script.google.com/macros/s/AKfycbzqnaeeny5slBFMAJZIDSlcQ7zB6eVH5NbgtgNIync3ijHkyq0iWUlCQ7piu2aJwMR0ng/exec', description: 'إدارة الرسوم الدراسية والحسابات والتقارير المالية.' },
   { id: 2, title: 'منظومة الشؤون الفنية والهندسية', url: 'https://script.google.com/macros/s/AKfycby-qbBb24mMxUaW1uLSxTODgnX_98UueEgEhj1OXUOMnv9QCA6m3N5-1uvbsKmlvlJN/exec', description: 'إدارة أعمال الصيانة والأصول والمشروعات الفنية والهندسية.' },
   { id: 3, title: 'منظومة وزارة التربية والتعليم', url: 'https://nec.gov.ly/SRS/UserLogin.aspx?value=login', description: 'الوصول إلى الخدمات الإلكترونية الخاصة بوزارة التربية والتعليم.' },
   { id: 4, title: 'منظومة شؤون الطلبة والامتحانات', url: 'https://edu-libya.com/student/admin/login', description: 'إدارة بيانات الطلبة والنتائج والامتحانات.' },
@@ -13,7 +13,7 @@ const SYSTEMS_CONFIG = [
   { id: 12, title: 'منظومة جمعية العقورية39', url: 'https://script.google.com/macros/s/AKfycbx7jHOWfpz-7bVdP1in4V1kEu2HfYnbQyh62IIMUVJdoRhCSSZ7lRZFKXGLm98Ogg5_sw/exec', description: 'منظومة جمعية العقورية39.', _logo: 'assets/images/12.png' },
   { id: 13, title: 'منظومة مكتب التعليم الخاص بنغازي', url: 'https://peo-benghazi.ly/school', description: 'منظومة مكتب التعليم الخاص بنغازي.', _logo: 'assets/images/13.jpg' },
   { id: 14, title: 'منصة مدرسة الساحل للتعليم الخاص', url: 'https://sites.google.com/view/alsahaalschool', description: 'منصة مدرسة الساحل للتعليم الخاص.', _logo: 'assets/images/1.png' },
-  { id: 15, title: 'منظومة الدرجات الشهرية والتقارير', url: 'https://script.google.com/macros/s/AKfycbyMLI_9MnIHOh_ZNRpXs1JhFlexaDvIJghO5JaVtK-cdujR7hygksqAt6RjKL0Jzh10bA/exec', description: 'إدارة الدرجات الشهرية وإصدار التقارير الأكاديمية.', _logo: 'assets/images/1.png' }
+  { id: 15, title: 'منظومة الدرجات الشهرية والتقارير', url: 'https://script.google.com/macros/s/AKfycbxk3ytQBiv9sYyV4Td-bJldZ0MYVEMC50W06EoKAue-AxU749PCo6S8CHflKFzlAfo2pw/exec', description: 'إدارة الدرجات الشهرية وإصدار التقارير الأكاديمية.', _logo: 'assets/images/1.png' }
 ];
 (function () {
   'use strict';
