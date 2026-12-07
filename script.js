@@ -33,7 +33,7 @@ const SYSTEM_CATEGORIES = [
 
 const SYSTEMS_CONFIG = [
   /* منظومات المدرسة الأساسية (6 منظومات) */
-  { id: 1, title: 'منظومة مدرسة الساحل المالية', url: 'https://script.google.com/macros/s/AKfycbzpmjwVob0ypSQyyL16XwwMoXld7OS1IyyjRqZsvJGoWzoAVmSFtYw0QKmnahDUJPteCw/exec', description: 'إدارة الرسوم الدراسية والحسابات والتقارير المالية.', category: 'school', priority: 1, featured: true },
+  { id: 1, title: 'منظومة مدرسة الساحل المالية', url: 'https://script.google.com/macros/s/AKfycbzVYSrrJhcA0FBkh4BKi8_fV5tZAyrlJGxLnCy_jwpVYo5A_5hEpa4L84Bo7wFCeBat3w/exec', description: 'إدارة الرسوم الدراسية والحسابات والتقارير المالية.', category: 'school', priority: 1, featured: true },
   { id: 14, title: 'منصة مدرسة الساحل للتعليم الخاص', url: 'https://sites.google.com/view/alsahaalschool', description: 'المنصة الرسمية لمدرسة الساحل للتعليم الخاص.', _logo: 'assets/images/1.png', category: 'school', priority: 2, featured: true },
   { id: 15, title: 'منظومة الدرجات الشهرية والتقارير', url: 'https://script.google.com/macros/s/AKfycbzmJ0vQG1tfv3RGD8wkM571a66an6WbT8wi6kCQ5bMYIrZLZzgQk9V-PKiF-OxS0PFOtQ/exec', description: 'إدارة الدرجات الشهرية وإصدار التقارير الأكاديمية.', _logo: 'assets/images/1.png', category: 'school', priority: 3, featured: true },
   { id: 4, title: 'منظومة شؤون الطلبة والامتحانات', url: 'https://edu-libya.com/student/admin/login', description: 'إدارة بيانات الطلبة والنتائج والامتحانات.', category: 'school', priority: 4, featured: true },
