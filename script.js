@@ -33,9 +33,9 @@ const SYSTEM_CATEGORIES = [
 
 const SYSTEMS_CONFIG = [
   /* منظومات المدرسة الأساسية (6 منظومات) */
-  { id: 1, title: 'منظومة مدرسة الساحل المالية', url: 'https://script.google.com/macros/s/AKfycbxWnTwlfC91J_PV2CvIiHxvhPQ4UY7HSkPezGSlXb9bZ4fhPPAbT_gsn8B3sWfO1zGSBg/exec', description: 'إدارة الرسوم الدراسية والحسابات والتقارير المالية.', category: 'school', priority: 1, featured: true },
+  { id: 1, title: 'منظومة مدرسة الساحل المالية', url: 'https://script.google.com/macros/s/AKfycbzxSl9BCidkf6_JLtKkSpdMHoE7P8GcSXBxAtY-kMVq-DFZZWhafVM9xsmyPbiHIzzj3Q/exec', description: 'إدارة الرسوم الدراسية والحسابات والتقارير المالية.', category: 'school', priority: 1, featured: true },
   { id: 14, title: 'منصة مدرسة الساحل للتعليم الخاص', url: 'https://sites.google.com/view/alsahaalschool', description: 'المنصة الرسمية لمدرسة الساحل للتعليم الخاص.', _logo: 'assets/images/1.png', category: 'school', priority: 2, featured: true },
-  { id: 15, title: 'منظومة الدرجات الشهرية والتقارير', url: 'https://script.google.com/macros/s/AKfycbxrvQbkzMJ1_Wk4F_3r7OwaBEtIAt5Mo6X0eIrfF1S9hXrXERdd6AuZupjq9RTu-YPbYQ/exec', description: 'إدارة الدرجات الشهرية وإصدار التقارير الأكاديمية.', _logo: 'assets/images/1.png', category: 'school', priority: 3, featured: true },
+  { id: 15, title: 'منظومة الدرجات الشهرية والتقارير', url: 'https://script.google.com/macros/s/AKfycbwVABWIEPajHccBTC_EBm41YfZUWSrgn963G-kI515AOS7UniNPUch52hvX3EzCTkmCvA/exec', description: 'إدارة الدرجات الشهرية وإصدار التقارير الأكاديمية.', _logo: 'assets/images/1.png', category: 'school', priority: 3, featured: true },
   { id: 4, title: 'منظومة شؤون الطلبة والامتحانات', url: 'https://edu-libya.com/student/admin/login', description: 'إدارة بيانات الطلبة والنتائج والامتحانات.', category: 'school', priority: 4, featured: true },
   { id: 3, title: 'منظومة وزارة التربية والتعليم', url: 'https://nec.gov.ly/SRS/UserLogin.aspx?value=login', description: 'الوصول إلى الخدمات الإلكترونية الخاصة بوزارة التربية والتعليم.', category: 'school', priority: 5, featured: true },
   { id: 13, title: 'منظومة مكتب التعليم الخاص بنغازي', url: 'https://peo-benghazi.ly/school', description: 'منظومة مكتب التعليم الخاص بنغازي.', _logo: 'assets/images/13.jpg', category: 'school', priority: 6, featured: true },
